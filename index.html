@@ -263,7 +263,7 @@ footer{padding:52px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bott
         <a href="#cara">Cara kerja</a>
         <a href="#faq">Tanya-jawab</a>
       </div>
-      <a class="btn btn-sunset" href="https://github.com/gfarrr/keepbox/releases/download/v1.9.1-build.252-134-1/app-release.apk">
+      <a class="btn btn-sunset" href="https://github.com/gfarrr/keepbox/releases/download/v1.9.5-build.260-142-1/keepbox-v1.9.5-build.260.apk">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
         Download
       </a>
@@ -277,7 +277,7 @@ footer{padding:52px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bott
     <h1>File kamu,<br><span class="senja">tersimpan</span> di <span class="kaca">bot kamu</span> sendiri.</h1>
     <p class="tagline">app kecil buat backup file ke bot telegram sendiri. <b>nggak ada server. nggak ada langganan.</b> yang ada cuma bot kamu, chat kamu, file kamu.</p>
     <div class="cta-row">
-      <a class="btn btn-sunset" href="https://github.com/gfarrr/keepbox/releases/download/v1.9.1-build.252-134-1/app-release.apk">
+      <a class="btn btn-sunset" href="https://github.com/gfarrr/keepbox/releases/download/v1.9.5-build.260-142-1/keepbox-v1.9.5-build.260.apk">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
         Download APK
       </a>
@@ -286,7 +286,7 @@ footer{padding:52px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bott
         Lihat di GitHub
       </a>
     </div>
-    <p class="cta-note">Versi stabil <span class="mono">v1.9.1</span> · APK 71,8 MB · Android · gratis, tanpa akun</p>
+    <p class="cta-note">Versi stabil <span class="mono">v1.9.5</span> · APK 71,8 MB · Android · gratis, tanpa akun</p>
     <div class="chips">
       <span class="chip"><i></i>Backup otomatis</span>
       <span class="chip"><i></i>Tanpa server</span>
@@ -357,6 +357,12 @@ footer{padding:52px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bott
         <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="9" cy="9" r="2"/><path d="m21 15-4.5-4.5L6 21"/></svg></span>
         <h3>Koleksi rapi</h3>
         <p>Foto, video, dan musik yang sudah ter-backup tampil kayak galeri. Ada folder <b>Love</b> dan folder buatanmu sendiri, plus sampul pilihanmu.</p>
+      </article>
+
+      <article class="card c-third reveal">
+        <span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A9.8 9.8 0 0 1 12 5c7 0 10 7 10 7a17.6 17.6 0 0 1-2.9 3.6M6.6 6.9A16.8 16.8 0 0 0 2 12s3 7 10 7c1.5 0 2.9-.3 4.1-.8"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg></span>
+        <h3>File Tersembunyi</h3>
+        <p>Lagu yang nggak disuka atau file yang bikin Koleksi berantakan? Sembunyikan dari menu titik tiga, aksesnya cuma lewat Pengaturan — bisa dikunci PIN, lupa PIN dibantu kode dari bot kamu sendiri. Backup-nya tetap jalan.</p>
       </article>
 
       <article class="card c-half reveal">
@@ -468,6 +474,10 @@ footer{padding:52px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bott
         <p class="ans">Jujur saja: <b>file tidak dienkripsi sebelum di-upload</b> — yang terenkripsi adalah token bot kamu di dalam HP. Jadi pakailah chat atau grup privat yang hanya kamu yang bisa akses, dan jaga token botmu seperti kata sandi.</p>
       </details>
       <details class="reveal">
+        <summary>File Tersembunyi itu terenkripsi?<span class="plus"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+        <p class="ans">Nggak, dan kami nggak akan bilang begitu. File Tersembunyi cuma menyembunyikan file dari Koleksi, pencarian, dan hitungan di dalam Keepbox — file-nya tetap terlihat di galeri HP dan chat Telegram tujuan, dan auto-backup tetap berjalan. PIN-nya opsional dan disimpan sebagai hash di vault terenkripsi, tidak pernah diekspor. Kalau lupa PIN, kode pemulihan sekali pakai dikirim bot kamu ke chat tujuan; kalau tujuanmu grup, semua anggota grup bisa membaca kode itu, jadi pakai chat privat ya.</p>
+      </details>
+      <details class="reveal">
         <summary>Kalau HP restart atau aplikasi ditutup?<span class="plus"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
         <p class="ans">Keepbox dirancang buat <b>bangun sendiri setelah restart</b> dan lanjut backup tanpa dibuka. Tapi tiap merek HP punya aturan hemat baterai sendiri — biar lancar, atur baterai Keepbox ke “Tidak dibatasi” dan izinkan autostart kalau HP-mu menyediakannya.</p>
       </details>
@@ -489,9 +499,9 @@ footer{padding:52px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bott
     <h2>Bot kamu. Chat kamu.<br>File kamu.</h2>
     <p>Download Keepbox, hubungkan bot Telegram-mu, dan biar backup-nya jalan sendiri mulai hari ini.</p>
     <div class="cta-row">
-      <a class="btn btn-sunset" href="https://github.com/gfarrr/keepbox/releases/download/v1.9.1-build.252-134-1/app-release.apk">
+      <a class="btn btn-sunset" href="https://github.com/gfarrr/keepbox/releases/download/v1.9.5-build.260-142-1/keepbox-v1.9.5-build.260.apk">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
-        Download APK v1.9.1
+        Download APK v1.9.5
       </a>
       <a class="btn btn-glass" href="https://t.me/keepbox_official" target="_blank" rel="noopener">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10.5 13.5M21 3l-6.8 18-3.7-7.5L3 9.8 21 3Z"/></svg>
